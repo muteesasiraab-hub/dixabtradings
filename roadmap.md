@@ -40,4 +40,4 @@
 - [ ] Confirm GitHub code sync is live (needs repo URL from user to verify)
 - [ ] Run security scan on the latest published code before broad sharing
 - [x] Publish current site state to live website — verified dixabtradings.com serves latest: new WhatsApp number, company name, directors' portal, merchant codes on /register
-- [ ] Automated mobile money: payments must settle directly to company MTN/Airtel mobile-money accounts, not a Flutterwave account; user confirms both providers approved. Blocked on redacted provider-issued production connection instructions and confirmation of settlement destination before secure credential collection; existing merchant payment methods retained. Flutterwave connection was cancelled before execution; its Uganda policy also prohibits multi-level marketing.
+- [ ] Connect the user's selected direct MTN + Airtel APIs. Await provider-issued production connection instructions with secrets removed and confirmation of company wallet settlement before collecting credentials securely. Keep current merchant payments, installments and full-payment director approval available; no MTN/Airtel connection is configured yet.
